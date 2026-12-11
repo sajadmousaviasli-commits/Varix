@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b14">
+<meta name="description" content="VARIX - برند دیجیتال سجاد موسوی، طراحی سایت و برنامه‌نویسی">
+<title>VARIX | Sajad Mousavi</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+--blue:#168cff;
+--dark:#070b14;
+--card:#101827;
+--text:#fff;
+--muted:#a2afc3;
+}
+
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body {
+font-family:'Vazirmatn',Tahoma,sans-serif;
+background:var(--dark);
+color:var(--text);
+line-height:1.9;
+}
+
+a {
+text-decoration:none;
+color:inherit;
+}
+
+header {
+position:sticky;
+top:0;
+z-index:100;
+background:rgba(7,11,20,.95);
+backdrop-filter:blur(15px);
+border-bottom:1px solid #1b2b42;
+}
+
+.nav {
+max-width:1150px;
+margin:auto;
+padding:17px 22px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.logo {
+font-size:29px;
+font-weight:800;
+letter-spacing:3px;
+color:var(--blue);
+}
+
+nav {
+display:flex;
+gap:22px;
+}
+
+nav a {
+color:#d5deeb;
+font-size:14px;
+transition:.3s;
+}
+
+nav a:hover {
+color:var(--blue);
+}
+
+.hero {
+min-height:670px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:90px 20px;
+background:radial-gradient(ellipse at center,#102c4d 0%,#070b14 68%);
+}
+
+.hero-content {
+max-width:800px;
+}
+
+.badge {
+display:inline-block;
+border:1px solid #168cff66;
+color:#56adff;
+border-radius:30px;
+padding:5px 20px;
+font-size:13px;
+margin-bottom:25px;
+}
+
+.hero h1 {
+font-size:clamp(42px,8vw,78px);
+font-weight:800;
+}
+
+.hero h1 span {
+color:var(--blue);
+text-shadow:0 0 30px #168cff66;
+}
+
+.hero h2 {
+font-size:21px;
+margin:12px 0;
+color:#d4deed;
+}
+
+.hero p {
+color:var(--muted);
+max-width:580px;
+margin:20px auto;
+}
+
+.buttons {
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.btn {
+padding:11px 27px;
+border-radius:9px;
+font-weight:600;
+transition:.3s;
+}
+
+.primary {
+background:var(--blue);
+color:white;
+}
+
+.secondary {
+border:1px solid #31547c;
+color:white;
+}
+
+.btn:hover {
+transform:translateY(-4px);
+box-shadow:0 8px 25px #168cff33;
+}
+
+section {
+max-width:1100px;
+margin:auto;
+padding:85px 22px;
+}
+
+.section-title {
+text-align:center;
+margin-bottom:40px;
+}
+
+.section-title h2 {
+font-size:32px;
+color:var(--blue);
+}
+
+.section-title p {
+color:var(--muted);
+font-size:14px;
+margin-top:8px;
+}
+
+.about-box {
+background:linear-gradient(135deg,#101d30,#0b1220);
+border:1px solid #1c3656;
+border-radius:18px;
+padding:35px;
+text-align:center;
+}
+
+.about-box p {
+color:#c2cede;
+}
+
+.grid {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card {
+background:var(--card);
+border:1px solid #1c3049;
+border-radius:16px;
+padding:28px 22px;
+text-align:center;
+transition:.3s;
+}
+
+.card:hover {
+transform:translateY(-7px);
+border-color:var(--blue);
+}
+
+.icon {
+font-size:35px;
+margin-bottom:12px;
+}
+
+.card h3 {
+color:#58adff;
+margin-bottom:10px;
+}
+
+.card p {
+color:var(--muted);
+font-size:14px;
+}
+
+.project {
+border:1px dashed #31547c;
+background:#0d1726;
+border-radius:15px;
+padding:35px 20px;
+text-align:center;
+}
+
+.project h3 {
+color:var(--blue);
+}
+
+.contact-box {
+background:linear-gradient(135deg,#102440,#101827);
+border:1px solid #234a74;
+padding:40px 20px;
+border-radius:18px;
+text-align:center;
+}
+
+.contact-box p {
+color:#c3d0e0;
+margin:15px 0 20px;
+}
+
+footer {
+background:#05080f;
+border-top:1px solid #1b2b42;
+text-align:center;
+padding:25px 15px;
+color:#8795aa;
+font-size:13px;
+}
+
+footer span {
+color:var(--blue);
+}
+
+@media(max-width:650px) {
+.nav {
+flex-direction:column;
+gap:12px;
+}
+
+nav {
+gap:12px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+nav a {
+font-size:12px;
+}
+
+.hero {
+min-height:570px;
+}
+
+.about-box {
+padding:24px 18px;
+}
+
+section {
+padding:65px 18px;
+}
+}
+</style></head><body><header>
+<div class="nav">
+<a href="#home" class="logo">VARIX.</a><nav>
+<a href="#home">خانه</a>
+<a href="#about">درباره ما</a>
+<a href="#services">خدمات</a>
+<a href="#projects">نمونه‌کارها</a>
+<a href="#contact">ارتباط</a>
+</nav>
+</div>
+</header><main><div class="hero" id="home">
+<div class="hero-content"><div class="badge">WELCOME TO VARIX DIGITAL</div><h1>به دنیای <span>VARIX</span> خوش آمدید</h1><h2>سجاد موسوی | طراح وب و علاقه‌مند به برنامه‌نویسی</h2><p>
+واریکس یک برند دیجیتال با هدف تبدیل ایده‌های خلاقانه
+به تجربه‌های مدرن در دنیای وب است.
+اینجا آغاز یک مسیر تازه برای ساختن آینده دیجیتال است.
+</p><div class="buttons">
+<a href="#about" class="btn primary">درباره واریکس</a>
+<a href="#contact" class="btn secondary">ارتباط با من</a>
+</div></div>
+</div><section id="about"><div class="section-title">
+<h2>درباره VARIX</h2>
+<p>خلاقیت، تکنولوژی و آینده</p>
+</div><div class="about-box">
+<p>
+VARIX برند شخصی سجاد موسوی در زمینه دنیای دیجیتال است.
+هدف این مجموعه یادگیری، توسعه و خلق پروژه‌های مدرن
+در حوزه طراحی وب و برنامه‌نویسی است.
+ما به ایده‌های بزرگ و پیشرفت مداوم باور داریم.
+</p>
+</div></section><section id="services"><div class="section-title">
+<h2>خدمات واریکس</h2>
+<p>راهکارهای دیجیتال و طراحی مدرن</p>
+</div><div class="grid"><div class="card">
+<div class="icon">💻</div>
+<h3>طراحی سایت</h3>
+<p>طراحی صفحات مدرن و واکنش‌گرا برای موبایل و کامپیوتر.</p>
+</div><div class="card">
+<div class="icon">🎨</div>
+<h3>طراحی رابط کاربری</h3>
+<p>خلق ظاهر زیبا و تجربه کاربری جذاب.</p>
+</div><div class="card">
+<div class="icon">⚡</div>
+<h3>برنامه‌نویسی</h3>
+<p>توسعه پروژه‌های وب و ساخت قابلیت‌های کاربردی.</p>
+</div></div>
+</section><section id="projects"><div class="section-title">
+<h2>نمونه‌کارهای واریکس</h2>
+<p>پروژه‌های در حال توسعه</p>
+</div><div class="project">
+<div class="icon">🚀</div>
+<h3>به‌زودی در VARIX</h3>
+<p>نمونه‌کارهای جدید ما به‌زودی در این قسمت قرار می‌گیرند.</p>
+</div></section><section id="contact"><div class="section-title">
+<h2>ارتباط با واریکس</h2>
+<p>آغاز یک همکاری جدید</p>
+</div><div class="contact-box">
+<h2>ایده‌ای برای ساختن دارید؟</h2>
+<p>برای همکاری و ارتباط با سجاد موسوی آماده‌ایم.</p>
+<a href="#home" class="btn primary">بازگشت به صفحه اصلی</a>
+</div></section></main><footer>
+© 2026 <span>VARIX DIGITAL</span>
+<br>
+Founded by Sajad Mousavi
+<br>
+تمام حقوق محفوظ است.
+</footer></body>
+</html>
